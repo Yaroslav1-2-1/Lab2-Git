@@ -1,0 +1,15 @@
+# Системні файли Windows / macOS
+Thumbs.db
+.DS_Store
+
+# Логи та тимчасові файли
+*.log
+tmp/
+
+# Папки середовищ розробки та бібліотек (залежно від мови)
+node_modules/
+__pycache__/
+bin/
+obj/
+.idea/
+.vscode/
